@@ -1,13 +1,15 @@
+* Cards 2000 Key 1002A
 * 23 Keys
-* Cardreader is RTuted through the board, no further electrical connection
+* Cardreader is routed through the board, no further electrical connection
 * Switches are arranged in a matrix
 
-# Sockets
+# Commectors
 
-CPU: Front Left Top, 2x13, connects via ribbon to cpu board
-LT: Front Left Top, 2x5, not populated
-RT: Front Right Top, 1x9, connects via ribbon to cardreader
-RB: Front Right Bottom, 1x7, unpopulated, probably secondary cardreader
+(All locations assume front view)
+CPU: Left Bottom, 2x13, 1=bottom right, connects via ribbon to cpu board
+LT: Left Top, 2x5, 1=top right, not populated
+RT: Right Top, 1x9, 1=top, connects via ribbon to cardreader
+RB: Right Bottom, 1x7, 1=top, unpopulated, probably secondary cardreader
 
 # Pinout (from CPU)
 
